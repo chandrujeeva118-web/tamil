@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chandrujeeva118-web.github.io/portfolio/sitemap.xml
